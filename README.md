@@ -21,8 +21,8 @@
 
 I forgot how much fun it is to start the day with Advent of Code. Since I'm a "prompt engineer" now, I don't write as much by hand. It was refreshing to just break down a simple problem, relearn a few dict methods, and start helping the elves again. :)
 
-Today's breakdown
-Strategy: Mine
+Today's breakdown<br/>
+Strategy: Mine<br/>
 AI help: when I searched dict methods, I referenced the Google AI summary
 
 

@@ -29,6 +29,10 @@ AI help: when I searched dict methods, I referenced the Google AI summary
 [back to top](#top)
 
 ## <a name="day2">Day 2</a>
+🌟 🌟
+Variable disambiguation kicked my tail today. I had various logic issues to work out and ... ahem... I have some higher priority things I had to make sure I took care of. AI only came in at the end when I needed a code review to help me understand what was happening with one set of counts. Turns out using v for both 'violet' and 'value' is not a good idea. Leaving the debug lines because why not. :D 
+
+DAY 2 DONE
 
 
 

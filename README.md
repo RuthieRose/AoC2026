@@ -40,6 +40,11 @@ DAY 2 DONE
 [back to top](#top)
 
 ## <a name="day3">Day 3</a>
+🌟 🌟
+
+I know there has to be an elegant mathematical solution and instead I'm over here reinventing planes haha. This was fun. No AI use today at all. However my Erin Condren planner had some pages ripped out and I was deriving rotating squares on a plane with highlighters looooool. 
+
+Good times. Day 3 in the books!!
 
 
 
